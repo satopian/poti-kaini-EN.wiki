@@ -1,4 +1,4 @@
-# Welcome to the POTI-board Kai Ni wiki
+# Welcome to the POTI-board EVO wiki
 
 I'm trying to translate for someone who doesn't understand Japanese sentences. (by sakots)
 
