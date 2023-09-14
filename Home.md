@@ -41,8 +41,8 @@ Otherwise they should work as they are.
 This is because the HTML files haven't been updated yet. Try writing an update in admin mode, or by posting something. The HTML files will be updated when there are any posts.
 
 ### The text of the file is in one line!
-Since the line ending is "LF", it may be displayed in one line with older Windows versions and software (Windows 10's Notepad, for example, is not affected). But Windows 10's Notepad should not be used because BOM is attached to the beginning of the file and it may cause an error.
-
+Since the line ending is "LF", it may be displayed in one line with older Windows versions and software (Windows 10's Notepad, for example, is not affected). But Windows 10's Notepad BOM is attached to the beginning of the file and it may cause an error.
+Be mindful to save without BOM.
 Please use an editor that supports the "LF" line ending, like [Notepad++](https://notepad-plus-plus.org/).
 
 ### I can't download from GitHub.
